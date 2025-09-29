@@ -1,0 +1,8 @@
+tests:
+  fw_challenge.ztest.ble_codec:
+    platform_allow:
+      - native_sim
+    integration_platforms:
+      - native_sim
+    tags:
+      - my test

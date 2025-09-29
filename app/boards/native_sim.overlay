@@ -1,0 +1,51 @@
+/*
+ * Copyright (c) 2025 CZ
+ *
+ * SPDX-License-Identifier: Apache-2.0
+ */
+
+/ {
+	zephyr,user {
+		io-channels = <&adc0 0>;
+	};
+
+	aliases {
+		btn-user = &button0;
+	};
+
+	app {
+		compatible = "app,config";
+		sample-interval-ms = <6000>;
+		voltage-threshold-mv = <3300>;
+		enable-ble;
+	};
+
+
+	buttons {
+		compatible = "gpio-keys";
+		button0: button_0 {
+			gpios = <&gpio0 0 GPIO_ACTIVE_LOW>;
+			label = "Button 0";
+		};
+	};
+
+};
+
+
+&adc0 {
+	status = "okay";
+	#address-cells = <1>;
+	#size-cells = <0>;
+	ref-internal-mv = <3300>;
+	ref-vdd-mv = <3300>;
+
+	channel@0 {
+		reg = <0>;
+		zephyr,gain = "ADC_GAIN_1_6";
+		zephyr,reference = "ADC_REF_INTERNAL";
+		zephyr,acquisition-time = <ADC_ACQ_TIME_DEFAULT>;
+		zephyr,resolution = <14>;
+		zephyr,oversampling = <8>;
+	};
+};
+

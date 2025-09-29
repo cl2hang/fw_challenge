@@ -1,0 +1,13 @@
+description: FW Challenge device binding
+compatible: "app,config"
+
+properties:
+    sample-interval-ms:
+        type: int
+        description: The sampling interval in ms
+    voltage-threshold-mv:
+        type: int
+        description: The threshold VDD voltage in mV
+    enable-ble:
+        type: boolean
+        description: Whether Bluetooth is enabled

@@ -1,0 +1,31 @@
+#
+# Copyright (c) 2025 CZ
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+
+mainmenu "FW Challenge Options"
+
+
+config APP_SAMPLE_INTERVAL_MS
+    int "Application sample Interval (ms)"
+    range 100 60000
+    default 5000
+    help
+      Application sample Interval (ms). 5000ms by default.
+
+
+config APP_VOLTAGE_THRESHOLD_MV
+    int "The threshold voltage (mV) of VDD"
+    range 100 60000
+    default 3000
+    help
+      The threshold voltage (mV) of VDD. 3000mV by default.      
+
+config APP_LED_ACTIVE_LOW
+     bool "Whether the app LED is active low."
+     default n
+     help
+      Whether the app LED is active low. False by default.      
+
+source "Kconfig.zephyr"
