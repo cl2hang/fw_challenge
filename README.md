@@ -13,6 +13,8 @@ Here are a list of deliverables as required:
 * __ztests__: see folders __tests\ztest_app_config__ and __tests\ztest_ble_codec__.
 * __screen captures__: a video of system running boot logs showning notification toggling with button click; a video of running with native-sim in the commandline environment; Kconfig app menu screenshot. See __docs__ folder for detail.
 
+__Correction__: due to the file size, the video of firmware running on native_sim is available on [here](https://drive.google.com/file/d/1NVA9mYdKYvTYork-yMGs31dmLUVOWLED/view?usp=share_link) on Google Drive.
+
 ## Build & Run Steps
 
 This project has been tested during development on both boards __Ezurio BL652 DVK__, __Seeed XIAO nRF52840__, and the POSIX simulator __Native Sim__. The boards supported (but not yet tested) are __Nordic nRF52840 DK NRF52840__ and __Nordic NRF5340 DK NRF5340 Application__. 
@@ -122,5 +124,6 @@ I started my work on Friday, implemented most of the functions that day. On Satu
 I referred a lot open documents. Most are the Zephyr documentation, samples, source code, and a few Youtube videos. I did not use the AI assistance intentionally. Of course, there's always an "AI Overview" after a Google search. I did have a look at the content for a few times, especially when I want to quickly understand native-sim but could not get enough open resouces promptly. If it counts, this is the only chance that I have an access to AI.
   
 ## Acknowledgement
+
 
 Great gratitude for the interview opportunity and your time and effort in reviewing my work! Please feel free to contact me if you have any question about the project or encounter any issue when building and running the firmware. 
