@@ -1,6 +1,6 @@
 # FW-Challenge
 
-My take-home interview project. It's a small, production-flavored Zephyr application that samples a “battery voltage” channel on a Nordic DK, exposes readings over BLE, persists a counter across reboots, and is configurable at runtime and at build time.
+A small, production-flavored Zephyr application that samples a “battery voltage” channel on a Nordic DK, exposes readings over BLE, persists a counter across reboots, and is configurable at runtime and at build time.
 
 ## Deliverables
 
@@ -114,16 +114,3 @@ Maybe this issue is not for all boards, but BLE advertising cannot be started su
 ### 7. Native-sim
 
 This is the 1st time that I am using native-sim. My previous work experience are all on the target boards directly. So the first challenge for me is that __I don't have a Linux system and cannot run native-sim directly in VS Code__. I have to install a WSL subsystem on my PC, so that I can at least run native-sim in a commandline environment.
-
-### 8. My Time Management
-
-I started my work on Friday, implemented most of the functions that day. On Saturday, I got all the code refactored and improved, and all functions were implemented. On Sunday, I devoted all my efforts on native-sim and ztests. In Monday morning, my work is on documentation and the various delivarables. 
-
-### 9. Regard the Plagiarism & AI policy
-
-I referred a lot open documents. Most are the Zephyr documentation, samples, source code, and a few Youtube videos. I did not use the AI assistance intentionally. Of course, there's always an "AI Overview" after a Google search. I did have a look at the content for a few times, especially when I want to quickly understand native-sim but could not get enough open resouces promptly. If it counts, this is the only chance that I have an access to AI.
-  
-## Acknowledgement
-
-
-Great gratitude for the interview opportunity and your time and effort in reviewing my work! Please feel free to contact me if you have any question about the project or encounter any issue when building and running the firmware. 
